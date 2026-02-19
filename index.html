@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Void Runner 3D - Pro Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/three.js"></script>
+</head>
+<body>
+
+    <div id="game-container"></div>
+    <div id="ui-layer">
+        <div class="stats-container">
+            <div class="stat-box">SCORE: <span id="current-score">0</span></div>
+            <div class="stat-box">BEST: <span id="high-score-val">0</span></div>
+        </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+        <h1>NEON VOID</h1>
+        <div id="ai-target-display" class="ai-target-msg">System Initializing...</div>
+        <div class="button-group">
+            <button id="start-btn">Initialize Warp</button>
+        </div>
+        <div id="best-score-label">BEST RECORD: <span id="best-val-start">0</span></div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over-screen" class="hidden">
+        <h1>LINK SEVERED</h1>
+        <p style="color: white; font-size: 24px;">FINAL SCORE: <span id="final-score-val">0</span></p>
+        <div id="ai-post-analysis" class="ai-target-msg"></div>
+        <div class="button-group">
+            <button id="restart-btn">Reconnect Link</button>
+        </div>
+    </div>
+
+    <script src="js/main.js">
+    </script>
+</body>
+</html>
